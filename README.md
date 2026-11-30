@@ -349,6 +349,7 @@
 | ------- |
 | [0682-baseball-game](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0735-asteroid-collision) |
+| [3360-stone-removal-game](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/3360-stone-removal-game) |
 | [3379-transformed-array](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/3379-transformed-array) |
 ## Dynamic Programming
 |  |
@@ -459,6 +460,7 @@
 | [0509-fibonacci-number](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/2366-minimum-replacements-to-sort-the-array) |
+| [3360-stone-removal-game](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/3360-stone-removal-game) |
 ## Timsort
 |  |
 | ------- |
