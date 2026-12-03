@@ -296,6 +296,7 @@
 | [0055-jump-game](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0057-insert-interval) |
+| [0064-minimum-path-sum](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
@@ -358,6 +359,7 @@
 | [0045-jump-game-ii](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -452,6 +454,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0085-maximal-rectangle](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0085-maximal-rectangle) |
 ## Math
 |  |
