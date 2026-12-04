@@ -324,6 +324,7 @@
 | [1046-last-stone-weight](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/1046-last-stone-weight) |
 | [1331-rank-transform-of-an-array](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1911-maximum-alternating-subsequence-sum](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/2366-minimum-replacements-to-sort-the-array) |
@@ -369,6 +370,7 @@
 | [0509-fibonacci-number](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0907-sum-of-subarray-minimums](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0907-sum-of-subarray-minimums) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [1911-maximum-alternating-subsequence-sum](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/1911-maximum-alternating-subsequence-sum) |
 ## Divide and Conquer
 |  |
 | ------- |
