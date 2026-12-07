@@ -182,6 +182,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0051-n-queens) |
@@ -272,6 +273,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0037-sudoku-solver](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0146-lru-cache) |
@@ -291,6 +293,7 @@
 ## Array
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0045-jump-game-ii) |
@@ -460,6 +463,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0064-minimum-path-sum](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0085-maximal-rectangle](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0085-maximal-rectangle) |
 ## Math
@@ -501,6 +505,7 @@
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0051-n-queens) |
 ## Prefix Sum
 |  |
@@ -527,4 +532,8 @@
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0279-perfect-squares) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
