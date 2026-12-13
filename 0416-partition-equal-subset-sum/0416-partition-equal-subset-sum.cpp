@@ -1,29 +1,27 @@
 class Solution {
 public:
-    bool solve(vector<int>& nums,int i,int x,vector<vector<int>>& dp){
-        if(x == 0) return true;
+    bool solve(int target,int i,vector<int>& nums,vector<vector<int>>& dp){
+        if(target == 0) return true;
         if(i >= nums.size()) return false;
 
-        if(dp[i][x] != -1) return dp[i][x];
+        if(dp[i][target] != -1) return dp[i][target];
 
         bool take = false;
-
-        if(x >= nums[i]){
-            take = solve(nums,i + 1,x - nums[i],dp);
+        if(target >= nums[i]){
+            take = solve(target - nums[i],i + 1,nums,dp);
         }
-        bool notTake = solve(nums,i + 1,x,dp);
+        bool notTake = solve(target,i + 1,nums,dp);
 
-        return dp[i][x] = notTake || take;
+        return dp[i][target] = take || notTake;
     }
 
     bool canPartition(vector<int>& nums) {
         int n = nums.size();
-
-        int S = accumulate(nums.begin(),nums.end(),0);
+        int S = accumulate(begin(nums),end(nums),0);
         if(S % 2 != 0) return false;
-        int x = S / 2;
 
-        vector<vector<int>>dp(n,vector<int>(x + 1,-1));
-        return solve(nums,0,x,dp);
+        int target = S / 2;
+        vector<vector<int>>dp(n,vector<int>(target + 1,-1));
+        return solve(target,0,nums,dp);
     }
 };
