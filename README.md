@@ -95,6 +95,7 @@
 | [0501-find-mode-in-binary-search-tree](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0513-find-bottom-left-tree-value](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0563-binary-tree-tilt](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0563-binary-tree-tilt) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0590-n-ary-tree-postorder-traversal) |
@@ -165,6 +166,7 @@
 | [0279-perfect-squares](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0279-perfect-squares) |
 | [0404-sum-of-left-leaves](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0513-find-bottom-left-tree-value) |
+| [0547-number-of-provinces](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0662-maximum-width-of-binary-tree) |
@@ -567,4 +569,12 @@
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0796-rotate-string) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
