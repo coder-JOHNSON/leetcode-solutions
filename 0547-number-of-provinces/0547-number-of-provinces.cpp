@@ -4,7 +4,7 @@ public:
         isVisited[u] = true;
 
         //Visit neighbours
-        for(int v : adj[u]){
+        for(int& v : adj[u]){
             if(!isVisited[v]){
                 dfs(adj,v,isVisited);
             }
