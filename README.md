@@ -492,6 +492,7 @@
 | [0066-plus-one](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0279-perfect-squares](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0279-perfect-squares) |
+| [0390-elimination-game](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0390-elimination-game) |
 | [0509-fibonacci-number](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/2366-minimum-replacements-to-sort-the-array) |
@@ -534,6 +535,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0390-elimination-game](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0390-elimination-game) |
 | [0509-fibonacci-number](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
