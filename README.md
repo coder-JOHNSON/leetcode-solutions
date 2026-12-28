@@ -172,6 +172,7 @@
 | [0279-perfect-squares](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0279-perfect-squares) |
 | [0404-sum-of-left-leaves](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0513-find-bottom-left-tree-value) |
+| [0542-01-matrix](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -341,6 +342,7 @@
 | [0435-non-overlapping-intervals](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0503-next-greater-element-ii](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0503-next-greater-element-ii) |
+| [0542-01-matrix](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0542-01-matrix) |
 | [0621-task-scheduler](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0648-replace-words](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0648-replace-words) |
 | [0682-baseball-game](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0682-baseball-game) |
@@ -408,6 +410,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0509-fibonacci-number) |
+| [0542-01-matrix](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0542-01-matrix) |
 | [0907-sum-of-subarray-minimums](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0907-sum-of-subarray-minimums) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/1911-maximum-alternating-subsequence-sum) |
@@ -501,6 +504,7 @@
 | [0085-maximal-rectangle](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/coder-JOHNSON/leetcode-solutions/tree/master/1020-number-of-enclaves) |
